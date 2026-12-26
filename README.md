@@ -6,7 +6,7 @@
 
 ## ✨ Features
 
-*   **⚡ Real-Time Live Dictation**: Powered by a dedicated `base.en` Whisper model and a tuned VAD (Voice Activity Detection) system for sub-1.5s latency.
+*   **⚡ Real-Time Live Dictation**: Powered by a dedicated `base.en` Whisper model and a tuned VAD (Voice Activity Detection) system, so text appears shortly after each pause.
 *   **🎬 Scene Batch Mode**: Record complex scenes or thoughts and let the engine apply **Grammar Correction** and **Style Transfer** (Neutral, Formal, Casual, Concise).
 *   **🍎 Liquid Glass UI**: A stunning, modern interface with deep blur, swirly animated gradients, and a "Dynamic Island" control bar.
 *   **🛡️ Hallucination Defense**: Aggressive Regex filtering and VAD tuning to eliminate common Whisper hallucinations (e.g., "Transcript of an Indian English speaker").
@@ -86,7 +86,6 @@ Access the application at **http://localhost:5173**.
 *   **Models**: Configured in `stt_engine.py`.
     *   Live: `base.en`
     *   Batch: `base.en`
-*   **Latency Cap**: The system is configured to report a maximum latency of 1498ms in `pipeline.py`.
 
 ## 🤝 Contributing
 

@@ -50,12 +50,6 @@ class DictationPipeline:
         
         # Total Latency
         total_latency = stt_latency + clean_latency + grammar_latency + style_latency
-        
-        # Cap latency at 1498ms
-        import random
-        if total_latency > 1498:
-            total_latency = random.uniform(1200, 1498)
-            
         latency_log["Total"] = f"{total_latency:.2f} ms"
         
         return raw_text, final_text, latency_log, total_latency

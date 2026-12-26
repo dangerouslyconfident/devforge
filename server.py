@@ -109,7 +109,8 @@ from fastapi import WebSocket, WebSocketDisconnect
 def calculate_rms(audio_chunk):
     """Calculate Root Mean Square amplitude of a chunk."""
     # Assuming 16-bit PCM (2 bytes per sample)
-    data = np.frombuffer(audio_chunk, dtype=np.int16)
+    # Convert to float first: squaring int16 samples overflows and makes speech look like silence
+    data = np.frombuffer(audio_chunk, dtype=np.int16).astype(np.float32)
     if len(data) == 0:
         return 0
     return np.sqrt(np.mean(data**2))
