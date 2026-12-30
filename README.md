@@ -2,7 +2,7 @@
 
 **FluxDictate** is a high-performance, offline, intelligent speech-to-text engine designed for real-time dictation and batch processing. 
 
-![FluxDictate UI](https://via.placeholder.com/800x450.png?text=FluxDictate+UI+Preview)
+![FluxDictate's live dictation screen, adding text while recording](docs/live-dictation.png)
 
 ## ✨ Features
 
@@ -27,8 +27,8 @@
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/yourusername/flux-dictate.git
-cd flux-dictate
+git clone https://github.com/dangerouslyconfident/devforge.git
+cd devforge
 ```
 
 ### 2. Backend Setup
